@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Evolve: grow up with it</title>
+<meta name="claude:search" content="A clickable concept prototype for Evolve, a life cover that starts free at 18 and changes with your life. The viewer travels through Nila's life, tapping a phone app at each stage, opens a story-style yearly recap, pays people in a sample bank app where Evolve is a tab, gets hints on what to tap next, or sits back for a narrated walk-through, and can plant a tree of rings for their own life. Illustrated scenes and tree rings, with sample numbers.">
+<meta name="description" content="A student concept by Team 3 Sigma. Travel through Nila's life, from 18 to 60, with one cover that changes with her.">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<p class="concept">IdeationX 3.0 concept by Team 3 Sigma. Not an official app.</p>
+
+<main id="world" class="ch0">
+  <div id="far" aria-hidden="true"></div>
+  <div id="track" aria-hidden="true"></div>
+  <div id="ground" aria-hidden="true"></div>
+  <div id="walker" aria-hidden="true"></div>
+  <p id="think" aria-hidden="true"></p>
+  <section id="story" aria-live="polite"></section>
+  <section id="phone" aria-label="Nila's phone"><div id="screen"></div></section>
+  <nav id="road" aria-label="Nila's life"></nav>
+</main>
+
+<section id="prologue" aria-label="Prologue"></section>
+<section id="wrapped" role="dialog" aria-modal="true" aria-label="Year Rings" hidden></section>
+<section id="judges" role="dialog" aria-modal="true" aria-label="Could this really work?" hidden></section>
+
+<section id="mine" role="dialog" aria-modal="true" aria-label="Your own tree" hidden></section>
+<div id="shield" aria-hidden="true"><b>Paused</b></div>
+<p id="sub" class="cap" aria-live="polite"></p>
+<div id="menu" role="group" aria-label="Help and controls"></div>
+<div id="guide" hidden><i class="halo"></i><div class="say" role="status"><p></p><button data-a="doit">Do it for me</button></div></div>
+
+<script src="art.js"></script>
+<script src="app.js"></script>
+<script src="voice.js"></script>
+<script src="extras.js"></script>
+</body>
+</html>
